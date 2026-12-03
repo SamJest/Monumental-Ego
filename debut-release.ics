@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Monumental Ego//Release Calendar//EN
+BEGIN:VEVENT
+UID:me-debut-target-20270122@monumentalego.com
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+STATUS:TENTATIVE
+SUMMARY:Monumental Ego - I Don't Need AI (target release)
+DESCRIPTION:Proposed release date subject to commercial music rights and distribution. Check the official site for confirmation.
+URL:https://monumentalego.com/music.html
+END:VEVENT
+END:VCALENDAR
